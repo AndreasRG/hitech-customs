@@ -1,0 +1,31 @@
+This folder "CSS" for all files. It's seperated into mobile version and pc version. Furthermore, the files are seperated into; default, HTML and components.
+
+
+---------------------------|Default Folder|---------------------------
+Contains all CSS for default settings such as font.
+
+defaultStyles.css :
+General repeating CSS. Eg. defaultFont.
+
+
+---------------------------|Components Folder|---------------------------
+Contains all CSS for specific components.
+
+
+header.css:
+CSS for header.html specificly.
+
+navbar.css:
+CSS for navbar.html specificly.
+
+footer.css:
+CSS for footer.html specificly.
+
+
+---------------------------|HTML Folder|---------------------------
+Contains all CSS for specific HTML pages.
+
+
+
+indexHTML.CSS :
+CSS for index.html specificly.

@@ -1,0 +1,37 @@
+/* These are the default styles for PC/large screen mode */
+
+@media (min-width: 768px) {
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+
+
+    @font-face {
+        font-family: 'Bungee';
+        src: url('/storage/fonts/Bungee-Regular.ttf') format('truetype');
+    }
+
+
+
+    h1 {
+        font-family: "Bungee", lighter;
+    }
+
+    a {
+        color: #FFFFFF;
+    }
+    a:visited {
+        color: #FFFFFF;
+    }
+    a:active {
+        color: #FFFFFF;
+    }
+    a:hover {
+        color: #FFFFFF;
+    }
+
+
+
+    
+}

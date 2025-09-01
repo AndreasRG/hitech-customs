@@ -1,0 +1,52 @@
+/* These are the header styles for PC/large screen mode */
+
+
+/* dev colors: */
+    header {
+        background-color: rgba(42, 109, 163, 0.2);
+    }
+    h1 {
+        background-color: rgba(144, 172, 44, 0.2);
+    }
+    ul {
+        background-color: rgba(182, 24, 24, 0.2);
+    }
+/* dev colors: */
+
+
+@media (min-width: 768px) {
+
+    header {
+        width: 100%;
+        margin: 0 8%;
+    }
+
+    div, ul {
+        display: flex;
+        flex-direction: row;
+    }
+
+    div {
+        justify-content: space-between;
+    }
+
+    ul {
+        min-width: 40%;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    button {
+        border: none;
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+
+    .headerNavButton {
+        margin: 15px;
+    }
+
+    #dropDownButton {
+        height: 48px;
+        margin-top: 16px;
+    }
+}
