@@ -1,7 +1,7 @@
 <!-- components/header.html -->
 <header>
   <div>
-    <h1>Hitech Customs</h1>
+    <h1>HITECH CUSTOMS</h1>
     <ul>
       <li>
         <button id="homeButtonHeader"><p class="headerNavButton headerButtonFont">Home</p></button>
@@ -16,7 +16,15 @@
         <button id="example3ButtonHeader"><p class="headerNavButton headerButtonFont">example3</p></button>
       </li>
     </ul>
-    <button id="dropDownButton"><p class="headerNavButton headerButtonFont">=</p></button>
+    <div id="dropDownMenu">
+      <button id="dropDownButton"><p class="headerNavButton headerButtonFont"><img id="dropDownMenuIcon" src="/storage/images/menuIconBlack.png"></img></p></button>
+      <ul id="dropDownUl" class="dropdown-toggle"> <!-- Max length of item: 18 letters -->
+        <li class="hiddenTest dropdown-toggle"><a href="/index.html">Home</a></li>
+        <li class="hiddenTest dropdown-toggle"><a href="/default.html">example1</a></li>
+        <li class="hiddenTest dropdown-toggle"><a href="/default.html">example2</a></li>
+        <li class="hiddenTest dropdown-toggle"><a href="/default.html">example3</a></li>
+      </ul>
+    </div>
   </div>
 </header>
 

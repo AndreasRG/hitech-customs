@@ -7,31 +7,58 @@
     }
 
 
+
     @font-face {
-        font-family: 'Bungee';
-        src: url('/storage/fonts/Bungee-Regular.ttf') format('truetype');
+        font-family: 'h1';
+        src: url('/storage/fonts/Oswald-VariableFont_wght.ttf') format('truetype');
+    }
+
+    @font-face {
+        font-family: 'h2';
+        src: url('/storage/fonts/Rajdhani-Medium.ttf') format('truetype');
+    }
+
+    @font-face {
+        font-family: 'h3';
+        src: url('/storage/fonts/Rajdhani-Light.ttf') format('truetype');
     }
 
 
 
     h1 {
-        font-family: "Bungee", lighter;
+        font-family: "h1", lighter;
     }
+
+    h2 {
+        font-family: "h2";
+    }
+
+
+    h3 {
+        font-family: "h3";
+    }
+
+
 
     a {
-        color: #FFFFFF;
+        color: #000000;
     }
     a:visited {
-        color: #FFFFFF;
+        color: #000000;
     }
     a:active {
-        color: #FFFFFF;
+        color: #000000;
     }
     a:hover {
-        color: #FFFFFF;
+        color: #000000;
+    }
+    a {
+        text-decoration: none;
     }
 
 
-
+    .hidde {/*------------------activate when ready--------------------*/
+        display: none;
+    }
     
 }

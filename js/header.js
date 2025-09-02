@@ -15,7 +15,7 @@ export async function loadHeader() {
     const html = await response.text();
     container.innerHTML = html;
 
-    // Attach listeners after header is injected
+    // Navigation listeners
     const navMap = {
       homeButtonHeader: '/index.html',
       example1ButtonHeader: '/default.html',
@@ -28,6 +28,19 @@ export async function loadHeader() {
         window.location.href = url;
       });
     });
+
+    // 🔄 Toggle dropdown visibility with fade
+    const dropDownButton = document.getElementById('dropDownButton');
+    if (dropDownButton) {
+      dropDownButton.addEventListener('click', () => {
+        const targets = container.querySelectorAll('.dropdown-toggle');
+        targets.forEach(el => {
+          el.classList.toggle('shown');
+        });
+      });
+    } else {
+      console.warn('dropDownButton not found in injected header');
+    }
 
   } catch (error) {
     console.error('Error loading header:', error);

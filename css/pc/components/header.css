@@ -1,29 +1,22 @@
 /* These are the header styles for PC/large screen mode */
 
 
-/* dev colors: */
-    header {
-        background-color: rgba(42, 109, 163, 0.2);
-    }
-    h1 {
-        background-color: rgba(144, 172, 44, 0.2);
-    }
-    ul {
-        background-color: rgba(182, 24, 24, 0.2);
-    }
-/* dev colors: */
-
-
 @media (min-width: 768px) {
 
     header {
         width: 100%;
         margin: 0 8%;
+        max-height: 100px;
+    }
+
+    h1 {
+        max-height: 59px;
     }
 
     div, ul {
         display: flex;
         flex-direction: row;
+        max-height: 100px;
     }
 
     div {
@@ -34,19 +27,90 @@
         min-width: 40%;
         justify-content: space-between;
         align-items: center;
+        margin-left: 8%;
     }
 
     button {
         border: none;
-        background-color: rgba(0, 0, 0, 0.2);
+        background-color: rgba(0, 0, 0, 0.0);
+        font-family: "h2";
+        font-size: large;
     }
 
     .headerNavButton {
         margin: 15px;
+        max-height: 48px;
+    }
+
+    #dropDownMenu {
+        display: flex;
+        flex-direction: column;
+        max-width: 50px;
+    }
+
+    #dropDownUl {
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+    }
+
+    #dropDownUl li {
+        text-align: right;
+        max-width: 150px;
+        margin-bottom: 10px;
     }
 
     #dropDownButton {
+        display: flex;
+        justify-content: center;
+        align-items: center;
         height: 48px;
-        margin-top: 16px;
+        margin-top: 20px;
+    }
+
+    #dropDownMenuIcon {
+        height: 50px;
+    }
+
+    .dropdown-toggle {
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.1s ease-in-out, visibility 0.2s ease-in-out;
+    }
+
+    .dropdown-toggle.shown {
+        opacity: 1;
+        visibility: visible;
     }
 }
+
+
+
+
+/* dev colors: *
+    header {
+        background-color: rgba(42, 109, 163, 0.2);
+    }
+    h1 {
+        background-color: rgba(144, 172, 44, 0.2);
+    }
+    ul {
+        background-color: rgba(182, 24, 24, 0.2);
+    }
+    button {
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+    #dropDownMenu {
+        background-color: rgba(24, 182, 77, 0.2);
+    }
+    #dropDownMenuIcon {
+        background-color: rgba(115, 42, 163, 0.2);
+    }
+    #dropDownUl li {
+        background-color: rgba(182, 24, 148, 0.2);
+    }
+/* dev colors: */
+
+.hiddenTes {
+        display: none;
+    }
