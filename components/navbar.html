@@ -1,6 +1,29 @@
 <!-- components/navbar.html -->
 <nav>
-  <li>
-    
-  </li>
+  <h1><a href="/index.html">HITECH CUSTOMS</a></h1>
+    <ul id="navBarNav">
+      <li>
+        <button id="homeButtonNav" class="navButton"><p class="navNavButton navButtonFont">Home</p></button>
+      </li>
+      <li>
+        <button id="websitesButtonNav" class="navButton"><p class="navNavButton navButtonFont">Websites</p></button>
+      </li>
+      <li>
+        <button id="applicationsButtonNav" class="navButton"><p class="navNavButton navButtonFont">Applications</p></button>
+      </li>
+      <li>
+        <button id="pcBuildsButtonNav" class="navButton"><p class="navNavButton navButtonFont">PC-Builds</p></button>
+      </li>
+    </ul>
+    <div id="navDropDownMenu">
+      <button id="navDropDownButton" class="navButton navButtonFont"><img id="navDropDownMenuIcon" src="/storage/images/menuIconBlack.png"></img></button>
+      <ul id="navDropDownUl" class="navDropdown-toggle"> <!-- Max length of item: 18 letters -->
+        <li class="hiddenTest navDropdown-toggle navDropDownFont"><a href="/index.html">Home</a></li>
+        <li class="hiddenTest navDropdown-toggle navDropDownFont"><a href="/websites.html">Websites</a></li>
+        <li class="hiddenTest navDropdown-toggle navDropDownFont"><a href="/applications.html">Applications</a></li>
+        <li class="hiddenTest navDropdown-toggle navDropDownFont"><a href="/pc-builds.html">PC-Builds</a></li>
+        <li class="hiddenTest navDropdown-toggle navDropDownFont"><a href="/about.html">About</a></li>
+        <li class="hiddenTest navDropdown-toggle navDropDownFont"><a href="https://andreasrg.github.io/PersonalPortfolio/" target="_blank" rel="noopener noreferrer">Portfolio</a></li>
+      </ul>
+    </div>
 </nav>

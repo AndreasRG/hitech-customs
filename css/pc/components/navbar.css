@@ -1,0 +1,178 @@
+/* These are the nav styles for PC/large screen mode */
+
+
+@media (min-width: 768px) {
+    
+    /*toogle navbar text color:*/
+    nav h1, nav p, #navDropDownButton img {
+        color: #000000;
+    }
+    nav a {
+        color: #000000;
+    }
+    nav a:visited {
+        color: #000000;
+    }
+    nav a:active {
+        color: #000000;
+    }
+    nav a:hover {
+        color: #000000;
+    }
+    nav a {
+        text-decoration: none;
+    }
+    /*toogle navbar color:*/
+
+
+
+     #defaultNavbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+        z-index: 2;
+        
+    }
+
+    
+    #defaultNavbar.visible {
+        opacity: 1;
+        pointer-events: auto;
+        background-color: rgba(255, 255, 255, 0.50);
+        z-index: 10;
+        
+    }
+
+    nav {
+        max-width: 100%;
+        margin: 0 8%;
+        max-height: 100px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    nav h1 {
+        max-height: 59px;
+        font-size: 2em;
+    }
+
+
+    #navBarNav {
+        display: flex;
+        flex-direction: row;
+    }
+
+    nav div {
+        justify-content: space-between;
+        max-height: 100px;
+    }
+
+    nav ul {
+        min-width: 40%;
+        justify-content: space-between;
+        align-items: center;
+        margin-left: 8%;
+    }
+
+    .navButton {
+        border: none;
+        background-color: rgba(0, 0, 0, 0.0);
+        font-family: "h2";
+        font-size: large;
+        
+    }
+
+    .headerNavButton {
+        margin: 15px;
+        max-height: 48px;
+    }
+
+    #navDropDownMenu {
+        display: flex;
+        flex-direction: column;
+        max-width: 50px;
+    }
+
+    #navDropDownUl {
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+        background-color: rgba(255, 255, 255, 0.50);
+        width: 77px;
+        position: relative;
+        top: 16px;
+        right: 31px;
+        z-index: 10;
+        color: #000000;
+    }
+
+    #navDropDownUl li {
+        text-align: right;
+        max-width: 150px;
+        margin-bottom: 10px;
+    }
+
+    #navDropDownButton {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 48px;
+        margin-top: 20px;
+    }
+
+    #navDropDownMenuIcon {
+        height: 50px;
+    }
+
+    .navDropDownFont {
+        font-family: "h3";
+        text-wrap: nowrap;
+    }
+
+    .navDropdown-toggle {
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.1s ease-in-out, visibility 0.2s ease-in-out;
+    }
+
+    .navDropdown-toggle.shown {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+
+
+
+/* dev colors: *
+    navbar {
+        background-color: rgba(42, 109, 163, 0.2);
+    }
+    h1 {
+        background-color: rgba(144, 172, 44, 0.2);
+    }
+    ul {
+        background-color: rgba(182, 24, 24, 0.2);
+    }
+    .navbarButton {
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+    #navDropDownMenu {
+        background-color: rgba(24, 182, 77, 0.2);
+    }
+    #navDropDownMenuIcon {
+        background-color: rgba(115, 42, 163, 0.2);
+    }
+    #navDropDownUl li {
+        background-color: rgba(182, 24, 148, 0.2);
+    }
+/* dev colors: */
+
+.hiddenTes {
+        display: none;
+    }

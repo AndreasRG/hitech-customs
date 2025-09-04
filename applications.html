@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hitech Customs</title>
+    <!-- styles loaded via script loadStyles.js! -->
+</head>
+<body>
+    <main>
+
+    <div id="defaultHeader"></div>
+    <div id="defaultNavbar"></div>
+
+
+
+    <div id="defaultFooter"></div>
+
+    </main>
+
+    <!-- scripts bellow: -->
+     <!-- components loading: -->
+    <script type="module">
+        import { loadHeader } from './js/header.js';
+        loadHeader();
+        import { loadNavbar } from './js/navbar.js';
+        loadNavbar();
+        import { loadFooter } from './js/footer.js';
+        loadFooter();
+    </script>
+
+    <!-- other scripts: -->
+    <script src="js/loadStyles.js"></script>
+</body>
+</html>

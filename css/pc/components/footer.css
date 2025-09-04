@@ -1,0 +1,93 @@
+/* These are the header styles for PC/large screen mode */
+
+
+@media (min-width: 768px) {
+
+    footer {
+        max-width: 100%;
+        margin: 0px 8%;
+        line-height: 1.5;
+    }
+
+    footer a {
+        text-decoration: underline;
+    }
+
+    footer h2 {
+        line-height: 0;
+    }
+
+    #mainListFooter {
+        display: flex;
+        justify-content: space-around;
+        margin: 0px;
+    }
+
+    footer ul li ul {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 15px;
+    }
+
+    footer ul li ul li {
+        margin: 10px;
+        font-family: "h2";
+    }
+
+    .timesOpeningHoursFooter {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        min-width: 300px;
+
+    }
+
+    #addressFooter {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    #shopFooter {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .contactFooter {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        min-width: 250px;
+    }
+
+    #helpFooter {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+}
+
+
+
+
+/* dev colors: *
+    footer {
+        background-color: rgba(42, 109, 163, 0.2);
+    }
+    footer ul {
+        background-color: rgba(182, 24, 24, 0.2);
+    }
+    footer ul li ul {
+        background-color: rgba(24, 182, 64, 0.2);
+    }
+    h3 {
+        background-color: rgba(121, 182, 24, 0.2);
+    }
+    
+    
+/* dev colors: */
+
+.hiddenTes {
+        display: none;
+    }

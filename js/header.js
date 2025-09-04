@@ -18,9 +18,9 @@ export async function loadHeader() {
     // Navigation listeners
     const navMap = {
       homeButtonHeader: '/index.html',
-      example1ButtonHeader: '/default.html',
-      example2ButtonHeader: '/default.html',
-      example3ButtonHeader: '/default.html',
+      websitesButtonHeader: '/websites.html',
+      applicationsButtonHeader: '/applications.html',
+      pcBuildsButtonHeader: '/pc-builds.html',
     };
 
     Object.entries(navMap).forEach(([id, url]) => {

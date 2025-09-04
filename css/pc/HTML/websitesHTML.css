@@ -1,0 +1,36 @@
+/* These are the websites.html styles for PC/large screen mode */
+
+@media (min-width: 768px) {
+    
+    
+
+    #websitesHTMLBanner {
+        height: 30vw;
+        width: 100%;
+        background-color: rgb(106, 119, 119);
+    }
+
+    #websitesHTMLBannerWebsite1 {
+        position: relative;
+        left: 20%;
+        top: 30%;
+    }
+    
+    .preview-container {
+        width: 250px;
+        height: 410px;
+        overflow: hidden;
+        position: relative;
+    }
+    .preview-container iframe {
+        transform: scale(0.219); /* Zoom in */
+        transform-origin: top left;
+        pointer-events: none; /* Disable interaction */
+        width: 1905px;
+        height: 2400px;
+        border: none;
+        position: absolute;
+        left: -83px;
+    }
+
+}

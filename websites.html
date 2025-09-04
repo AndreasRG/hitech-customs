@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hitech Customs</title>
+    <!-- styles loaded via script loadStyles.js! -->
+     <link rel="stylesheet" href="/css/pc/HTML/websitesHTML.css">
+</head>
+<body>
+    <main>
+
+    <div id="defaultHeader" class="testBackground"></div>
+    
+
+
+        <section id="websitesHTMLBanner">
+                <div id="websitesHTMLBannerWebsite1"class="preview-container">
+                    <iframe src="https://restaurantpassebaekgaard.dk/index.html" frameborder="0"></iframe>
+                </div>
+        </section>
+    <div id="defaultNavbar"></div>
+
+    <div id="defaultFooter"></div>
+
+    </main>
+
+    <!-- scripts bellow: -->
+     <!-- components loading: -->
+    <script type="module">
+        import { loadHeader } from './js/header.js';
+        loadHeader();
+        import { loadNavbar } from './js/navbar.js';
+        loadNavbar();
+        import { loadFooter } from './js/footer.js';
+        loadFooter();
+    </script>
+
+    <!-- other scripts: -->
+    <script src="js/loadStyles.js"></script>
+    <script src="js/websitesHTML.js"></script>
+</body>
+</html>
