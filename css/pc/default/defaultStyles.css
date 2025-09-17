@@ -25,6 +25,11 @@
         src: url('/storage/fonts/Rajdhani-Light.ttf') format('truetype');
     }
 
+    @font-face {
+        font-family: 'p';
+        src: url('/storage/fonts/Rajdhani-Light.ttf') format('truetype')
+    }
+
 
 
     h1 {

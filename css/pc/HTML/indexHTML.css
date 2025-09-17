@@ -14,6 +14,8 @@
         height: 30vw;
         z-index: 1;
         color: #FFFFFF;
+        max-width: 100%;
+        margin: 0 8%;
     }
 
     
@@ -34,6 +36,77 @@
         transition: transform 1s ease-out;
     }
 
+    #indexHTMLBannerTextbox {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        max-width: 100%;
+        height: 100%;
+    }
 
+    #indexHTMLBannerTextbox div {
+        max-width: 300px;
+        max-height: 500px;
+        margin-right: 0 50%;
+        background-color: rgb(0, 0, 0, 0.25);
+    }
 
+    #indexHTMLBannerTextbox div p {
+        font-family: p;
+        font-size: 20px;
+        line-height: 1.5;
+        margin: 10px;
+    }
+
+    #indexHTMLBanner button {
+        margin: 0px 10px 10px 10px;
+        border: none;
+        font-family: p;
+        color: #FFFFFF;
+        font-size: 20px;
+        background-color: rgb(109, 109, 109, 0.75);
+    }
+
+    #indexHTMLBannerTextbox div div {
+        display: flex;
+        width: 100%;
+        justify-content: flex-end;
+    }
 }
+
+
+
+/* dev colors: *
+    #indexHTMLBanner {
+        background-color: rgba(42, 109, 163, 0.2);
+    }
+    #indexHTMLBannerTextbox {
+        background-color: rgba(144, 172, 44, 0.2);
+    }
+    #indexHTMLBannerTextbox div {
+        background-color: rgba(182, 24, 24, 0.2);
+    }
+    #indexHTMLBannerTextbox div p {
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+    #dr {
+        background-color: rgba(24, 182, 77, 0.2);
+    }
+    #dr {
+        background-color: rgba(115, 42, 163, 0.2);
+    }
+    #dr {
+        background-color: rgba(182, 24, 148, 0.2);
+    }
+/* dev colors: */
+
+
+/*dev borders*
+    * {
+        border: 2px solid #000000;
+    }
+    body {
+        border: 1px solid #000000;
+    }
+    /*dev borders*/
